@@ -1,0 +1,10 @@
+__pycache__/
+tarayici_verisi/
+veri/
+ayarlar.json
+ilerleme.json
+musteriler.xlsx
+HAVUZ_AKTAR.csv
+*.yedek-*
+*.xlsx.yedek-*
+*.csv.yedek-*
